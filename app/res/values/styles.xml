@@ -1,0 +1,7 @@
+<resources>
+    <style name="OfferListItemText" parent="Widget.AppCompat.TextView">
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">@font/poppins</item>
+        <item name="android:textColor">@android:color/black</item>
+    </style>
+</resources>
